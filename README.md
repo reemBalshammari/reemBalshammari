@@ -4,7 +4,7 @@
 
 **Computer Science & Engineering Graduate**
 
-Software Development | Data Analytics | Digital Transformation
+AI Engineering | Data Engineering | Software Development | Data Analytics | Digital Transformation
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Reem_Alshammari-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/reem-buraykan-alshammari)
 [![Email](https://img.shields.io/badge/Email-Contact_me-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:reembrykan@gmail.com)
@@ -15,7 +15,7 @@ Software Development | Data Analytics | Digital Transformation
 
 I'm a Computer Science and Engineering graduate with practical experience in software and web development, data analysis, systems analysis and IT systems. Through my training and projects, I've worked on database-driven applications, interactive dashboards and digital process improvement.
 
-I'm particularly interested in Artificial Intelligence and Data Engineering. I enjoy learning through hands-on projects, understanding how systems work and finding practical solutions to problems.
+My main areas of interest are AI Engineering and Data Engineering. I enjoy connecting software development with data analytics, understanding how systems work and turning practical problems into technical solutions.
 
 I also lead the Technology & Development Committee at the Saudi Developers Community, combining my technical interests with team leadership and community development.
 
@@ -44,7 +44,7 @@ A web application for managing electrical incident reports, developed as my fina
 ### Nabihni Electricity — Analytics
 *From reports to insights.*
 
-An interactive dashboard that analyzes electrical incident reports and presents trends, report statuses and performance indicators.
+An interactive Power BI dashboard that complements my web development project by turning electrical incident records into actionable insights. It brings together data preparation, reporting, incident classification, geographic distribution and performance indicators in one analytical view.
 
 `Power BI` `Power Query` `SQL Server` `Data Visualization`
 
