@@ -50,6 +50,14 @@ An interactive Power BI dashboard that complements my web development project by
 
 ---
 
+<table>
+<tr>
+<td width="50%"><img src="https://raw.githubusercontent.com/reemBalshammari/NabihniElectricity/main/docs/images/home.png" width="320" alt="Nabihni Electricity interface"></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/reemBalshammari/Nabihni-Electricity-Power-BI/main/dashboard%20nabihni.png" width="320" alt="Power BI dashboard"></td>
+</tr>
+<tr><td align="center">Nabihni Electricity</td><td align="center">Power BI Analytics</td></tr>
+</table>
+
 ## Technical skills
 
 | Area | Technologies & skills |
