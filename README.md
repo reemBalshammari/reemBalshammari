@@ -44,7 +44,6 @@ I'm developing my expertise in AI Engineering and Data Engineering, with a parti
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-B87900?style=flat&logo=firebase&logoColor=white)
 
 **Data Analytics & Business Intelligence**
 
@@ -59,11 +58,20 @@ I'm developing my expertise in AI Engineering and Data Engineering, with a parti
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-181717?style=flat&logo=vercel&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-A259FF?style=flat&logo=figma&logoColor=white)
 
 **Additional Experience**
 
-Flutter · Dart · REST APIs · Authentication · Role-Based Access Control · Database Design · Systems Analysis · Data Visualization · RTL/LTR Localization
+REST APIs · Authentication · Role-Based Access Control · Database Design · Systems Analysis · Data Visualization · RTL/LTR Localization
+
+**UI/UX Design & Prototyping**
+
+![Figma](https://img.shields.io/badge/Figma-A259FF?style=flat&logo=figma&logoColor=white)
+
+Wireframing · Interactive Prototyping · Responsive Interface Design
+
+**Previous Exposure**
+
+Flutter · Dart · Firebase (academic project experience)
 
 **Currently Developing**
 
