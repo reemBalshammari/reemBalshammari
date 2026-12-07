@@ -35,13 +35,9 @@ I'm developing my expertise in AI Engineering and Data Engineering, with a parti
 
 ## Professional experience
 
-<table>
-<tr>
-<td align="center" width="33%"><img src="https://raw.githubusercontent.com/reemBalshammari/Tuwaiq-mini-store/main/wwwroot/images/tuwaiq.png" width="110" alt="Tuwaiq Academy"><br><strong>Tuwaiq Academy</strong><br>Web Development Trainee</td>
-<td align="center" width="33%"><strong>Ministry of Commerce</strong><br>Cooperative Trainee</td>
-<td align="center" width="33%"><strong>King Fahad Medical City</strong><br>Cooperative Trainee</td>
-</tr>
-</table>
+**Tuwaiq Academy** · **Ministry of Commerce** · **King Fahad Medical City**
+
+Web Development Training · Cooperative Training
 
 ## Leadership & community
 
